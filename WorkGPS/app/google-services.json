@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39357851691",
+    "project_id": "work-gps-dd533",
+    "storage_bucket": "work-gps-dd533.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39357851691:android:779650133d6165e962a26e",
+        "android_client_info": {
+          "package_name": "com.example.workgps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk6FNZxsPUFMmISPb3Wl-Yb4hHZVWY1gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
